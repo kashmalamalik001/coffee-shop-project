@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #0b0b0b;
+  color: white;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f0b35a;
+}
+
+/* Hero Section */
+.hero {
+  background: url('coffee-bg.jpg') no-repeat center center/cover;
+  color: white;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.btn {
+  background-color: #f0b35a;
+  border: none;
+  padding: 10px 25px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Coffee Types */
+.coffee-types {
+  display: flex;
+  justify-content: center;
+  background-color: #eee;
+  padding: 20px;
+  gap: 40px;
+}
+
+.type {
+  font-size: 18px;
+}
+
+/* Special Coffee */
+.special {
+  text-align: center;
+  padding: 40px 80px;
+}
+
+.coffee-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.coffee-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  padding: 15px;
+  width: 250px;
+}
+
+.coffee-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.coffee-card h3 {
+  margin: 10px 0;
+}
+
+/* Reviews */
+.reviews {
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+  padding: 40px 80px;
+}
+
+.review-box {
+  background: #222;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* Newsletter */
+.newsletter {
+  background: #f0b35a;
+  text-align: center;
+  padding: 30px;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  border: none;
+  background: #000;
+  color: white;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-around;
+  background: #0b0b0b;
+  color: white;
+  padding: 40px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  margin: 5px 0;
+}
